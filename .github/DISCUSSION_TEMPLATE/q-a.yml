@@ -1,0 +1,22 @@
+title: "[Q] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking. The community, the team and the Matrix AI assistant answer here.
+        Do not paste API keys, tokens, e-mail addresses or anything about your account: for account or billing questions, ask the Assistant inside Matrix or write to support@visuallogic.ai.
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try, and what happened?
+  - type: input
+    id: version
+    attributes:
+      label: Matrix client version and OS (if relevant)
